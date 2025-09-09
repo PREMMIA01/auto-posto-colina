@@ -1,0 +1,31 @@
+:root{
+  --bg:#0b1220; --card:#0f172a; --muted:#9aa4b2; --text:#e5e7eb;
+  --primary:#22c55e; --danger:#ef4444; --stroke:#1f2937;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:400 16px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell}
+.container{max-width:980px;margin:24px auto;padding:0 16px}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--stroke);background:#0d1425;position:sticky;top:0;z-index:10}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{font-size:28px}
+.title h1{font-size:18px;margin:0}
+.title small{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--stroke);border-radius:14px;padding:16px;margin-bottom:16px}
+.card-head{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.label{display:block;margin-bottom:6px;color:var(--muted)}
+.input{width:100%;padding:10px 12px;border:1px solid var(--stroke);border-radius:10px;background:#0b1324;color:var(--text)}
+.btn{padding:10px 14px;border-radius:10px;border:1px solid var(--stroke);background:#0b1324;color:var(--text);cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.btn.primary{background:var(--primary);border-color:#166534;color:#0a0f15}
+.row{display:flex;gap:10px;align-items:center}
+.row.right{justify-content:flex-end}
+.row.gap{gap:10px}
+.table{border:1px solid var(--stroke);border-radius:10px;overflow:hidden}
+.table-head,.table-row{display:grid;align-items:center}
+.table-head{background:#0b1324;color:var(--muted);padding:10px 12px;font-weight:600;border-bottom:1px solid var(--stroke)}
+.table-body .table-row{padding:8px 12px;border-bottom:1px solid var(--stroke)}
+.table-row:last-child{border-bottom:0}
+.grid-4{grid-template-columns:1.2fr 1fr 1fr 1.2fr}
+.muted{color:var(--muted)}
+.foot{display:flex;justify-content:space-between;gap:10px;margin:18px 0;color:var(--muted)}
+.badge{font-weight:700}

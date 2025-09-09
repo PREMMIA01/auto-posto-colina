@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Medição dos Tanques — Auto Posto Colina</title>
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">⛽</span>
+      <div class="title">
+        <h1>Medição dos Tanques</h1>
+        <small>Auto Posto Colina — SISTEMA DESENVOLVIDO POR NILDO</small>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-head">
+        <h2>Medição dos Tanque (SISTEMA DESENVOLVIDO POR NILDO)</h2>
+        <div class="muted">Todos os tanques usam <b>tabela fixa embutida</b>. Para alterar, somente Nildo.</div>
+      </div>
+
+      <div class="table">
+        <div class="table-head grid-4">
+          <div>Tanque</div><div>Nível</div><div>Capacidade</div><div>Litros (tabela)</div>
+        </div>
+        <div class="table-body" id="rows"></div>
+      </div>
+
+      <div class="row gap" style="margin-top:12px">
+        <button id="shareBtn" class="btn primary">Compartilhar no WhatsApp</button>
+        <button id="copyBtn" class="btn">Copiar texto</button>
+        <span class="muted" id="statusCopy" hidden>Copiado!</span>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>⛽ Auto Posto Colina</span>
+      <span class="muted">By • Nildo</span>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
