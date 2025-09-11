@@ -417,10 +417,9 @@ const TABLE_15K = {
   "150": 9331.0,
 };
 
-const TABLES = { "30k": TABLE_30K, "15k": TABLE_15K };
+const TABLES = { "30k":TABLE_30K, "15k":TABLE_15K };
 
-// ===== AJUDAR =====
-const fmt2 = n => Number(n||0).toLocaleString("pt-BR", {maximumFractionDigits:0});
+const fmt2 = v => Number(v).toLocaleString("pt-BR", {maximumFractionDigits:0});
 function lookupExact(map, nivel){
   const k = String(Math.round(Number(nivel)));
   return (map && k in map) ? Number(map[k]) : null;
@@ -483,18 +482,22 @@ function buildSharePlainText(){
   const mm = String(today.getMonth()+1).padStart(2,'0');
   const yyyy = today.getFullYear();
   const dmy = `${dd}/${mm}/${yyyy}`;
+  const hours = String(today.getHours()).padStart(2,'0');
+  const minutes = String(today.getMinutes()).padStart(2,'0');
+  const time = `${hours}:${minutes}`;
 
   const get = k => (inputs[k].value||"0");
   const lit = k => outputs[k].textContent || "—";
 
   return [
     "📍 *Auto Posto Colina - Medição dos Tanques* 📍",
-    `         ${dmy} `,
-    `🟡 G.Comum= ${get("gcomum")} (${lit("gcomum")})`,
-    `🔵 G Aditivada= ${get("gadi")} (${lit("gadi")}) `,
-    `🟠 D S10= ${get("ds10")} (${lit("ds10")})`,
-    `🟤 D S500= ${get("ds500")} (${lit("ds500")})`,
-    "       AUTO POSTO COLINA.."
+    `    📅 Data: ${dmy} | 🕒 ${time}`,
+    "",
+    `🟡 \`G.Comum\`= ${get("gcomum")} (${lit("gcomum")})`,
+    `🔵 \`G Aditivada\`= ${get("gadi")} (${lit("gadi")}) `,
+    `🟠 \`D S10\`= ${get("ds10")} (${lit("ds10")})`,
+    `🟤 \`D S500\`= ${get("ds500")} (${lit("ds500")})`,
+    "       _AUTO POSTO COLINA_"
   ].join("\n");
 }
 
