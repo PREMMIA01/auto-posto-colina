@@ -146,7 +146,7 @@ function buildSharePlainText(){
     `🔵 G Aditivada= ${get("gadi")} (${lit("gadi")}) `,
     `🟠 D S10= ${get("ds10")} (${lit("ds10")})`,
     `🟤 D S500= ${get("ds500")} (${lit("ds500")})`,
-    "       AUTO POSTO COLINA."
+    "       AUTO POSTO COLINA.."
   ].join("\n");
 }
 
