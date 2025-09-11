@@ -595,7 +595,7 @@ function buildSharePlainText(){
     "",
     `🟡 \*G.Comum\* = ${get("gcomum")} (${lit("gcomum")})`,
     `🔵 \*G Aditivada\* = ${get("gadi")} (${lit("gadi")}) `,
-    `🟠 \* D S10\* = ${get("ds10")} (${lit("ds10")})`,
+    `🟠 \*D S10\* = ${get("ds10")} (${lit("ds10")})`,
     `🟤 \*D S500\* = ${get("ds500")} (${lit("ds500")})`,
     "       _AUTO POSTO COLINA_"
   ].join("\n");
