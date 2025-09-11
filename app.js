@@ -139,7 +139,7 @@ function buildSharePlainText(){
   const lit = k => outputs[k].textContent || "—";
 
   return [
-    "Auto Posto Colina:*",
+    "*Auto Posto Colina:*",
     "      MEDIÇÃO DOS TANQUES",
     `         ${dmy} `,
     `🟡 G.Comum= ${get("gcomum")} (${lit("gcomum")})`,
