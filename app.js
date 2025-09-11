@@ -8,7 +8,7 @@ const TANKS = [
 
 // ===== Tabelas FIXAS embutidas =====
 const TABLE_30K = {
-    "1": 12.0,
+  "1": 12.0,
   "2": 38.0,
   "3": 66.0,
   "4": 101.0,
