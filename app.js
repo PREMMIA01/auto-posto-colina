@@ -478,8 +478,7 @@ function buildSharePlainText(){
   const lit = k => outputs[k].textContent || "—";
 
   return [
-    "*Auto Posto Colina:*",
-    "      MEDIÇÃO DOS TANQUES",
+    "📍 *Auto Posto Colina - Medição dos Tanques* 📍",
     `         ${dmy} `,
     `🟡 G.Comum= ${get("gcomum")} (${lit("gcomum")})`,
     `🔵 G Aditivada= ${get("gadi")} (${lit("gadi")}) `,
